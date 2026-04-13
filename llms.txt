@@ -1,0 +1,25 @@
+# Al Jabreen Perfumes
+
+> متجر الجابرين للعطور هو متجر إلكتروني متخصص في بيع العطور الفاخرة في السعودية، يقدم مجموعة متنوعة من العطور الشرقية مثل العود والمسك، بالإضافة إلى العطور الفرنسية وعطور النيش. يوفر المتجر عطور رجالية ونسائية وعطور أطفال وعطور شعر وجسم، مع تركيز على الجودة والتجربة الفاخرة.
+
+## Main Pages
+- https://aljabreenperfumes.com/ar
+- https://aljabreenperfumes.com/ar/brands
+- https://aljabreenperfumes.com/ar/p/wpNNN
+
+## Categories
+- جميع المنتجات: https://aljabreenperfumes.com/ar/category/yDywyb?filters[category_id]=748160879
+- عطور رجالية: https://aljabreenperfumes.com/ar/category/YAyQyO?filters[category_id]=1139470438
+- عطور نسائية: https://aljabreenperfumes.com/ar/category/pEXYXN?filters[category_id]=964255073
+- عطور نيش: https://aljabreenperfumes.com/ar/category/pEXYXN?filters[category_id]=1063325559
+- عطور عود: https://aljabreenperfumes.com/ar/category/wdrBrx?filters[category_id]=1387526254
+- عطور شعر: https://aljabreenperfumes.com/ar/category/jyXbXz?filters[category_id]=1697422179
+- عطور جسم: https://aljabreenperfumes.com/ar/category/DXedDw?filters[category_id]=888171634
+- عطور أطفال: https://aljabreenperfumes.com/ar/category/agRBoz?filters[category_id]=2012578667
+- العروض: https://aljabreenperfumes.com/ar/category/jyvzRz?filters[category_id]=649356167
+
+## Blog & Guides
+- https://aljabreenperfumes.com/ar/blog
+
+## Customer Support
+- واتساب: https://api.whatsapp.com/send/?phone=966570870974
